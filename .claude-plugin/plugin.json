@@ -13,7 +13,7 @@
   "license": "MIT",
   "keywords": ["superghost", "ghost", "blog", "theme", "mcp"],
   "mcpServers": "./.mcp.json",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://superghost.ai/",
   "supportUrl": "https://superghost.ai/",
   "privacyPolicyUrl": "https://superghost.ai/privacy/",

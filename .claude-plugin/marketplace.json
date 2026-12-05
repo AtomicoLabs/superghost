@@ -1,0 +1,17 @@
+{
+  "name": "superghost",
+  "owner": {
+    "name": "AtomicoLabs",
+    "email": "c@atomicolabs.com"
+  },
+  "description": "SuperGhost blog and theme tools",
+  "plugins": [
+    {
+      "name": "superghost",
+      "source": "./",
+      "description": "Redesign your Ghost site by asking for it. Posts, pages, newsletters, and a real theme editor.",
+      "homepage": "https://superghost.ai",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "superghost",
+  "displayName": "SuperGhost",
+  "version": "0.1.0",
+  "description": "Redesign your Ghost site by asking for it. Connect the assistant you already use to your SuperGhost blog: posts, pages, newsletters, and a real theme editor.",
+  "author": {
+    "name": "AtomicoLabs",
+    "email": "c@atomicolabs.com"
+  },
+  "homepage": "https://superghost.ai",
+  "repository": "https://github.com/AtomicoLabs/superghost",
+  "license": "MIT",
+  "keywords": ["superghost", "ghost", "blog", "theme", "mcp"],
+  "logo": "assets/logo.svg"
+}

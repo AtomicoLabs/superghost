@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "superghost": {
+      "type": "http",
+      "url": "https://superghost.ai/mcp"
+    }
+  }
+}

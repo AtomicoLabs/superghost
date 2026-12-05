@@ -1,0 +1,35 @@
+{
+  "name": "superghost",
+  "version": "0.1.0",
+  "description": "Redesign your Ghost site by asking for it. Connect the assistant you already use to your SuperGhost blog: posts, pages, newsletters, and a real theme editor.",
+  "author": {
+    "name": "AtomicoLabs",
+    "email": "c@atomicolabs.com",
+    "url": "https://superghost.ai"
+  },
+  "homepage": "https://superghost.ai",
+  "repository": "https://github.com/AtomicoLabs/superghost",
+  "license": "MIT",
+  "keywords": ["superghost", "ghost", "blog", "theme", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "SuperGhost",
+    "shortDescription": "Redesign your Ghost site by asking for it.",
+    "longDescription": "SuperGhost is managed hosting for Ghost. Your blog or site is live in minutes, and this plugin connects the assistant you already use to the MCP server with a theme editor. Describe the change and your theme updates. It changes the actual theme on the actual site. The same connection drafts, schedules, and publishes posts, pages, and newsletters. Sign in with the SuperGhost account that owns the blog. $9.99 a month.",
+    "developerName": "AtomicoLabs",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://superghost.ai",
+    "privacyPolicyURL": "https://superghost.ai/privacy/",
+    "termsOfServiceURL": "https://superghost.ai/terms/",
+    "defaultPrompt": [
+      "Show me the drafts on my SuperGhost blog.",
+      "Read my theme and tell me how the homepage is built.",
+      "Change the theme header, save a new version, and wait before activating it."
+    ],
+    "brandColor": "#1A8EF2",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
